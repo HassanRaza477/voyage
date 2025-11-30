@@ -28,9 +28,9 @@ const Footer = () => {
           <div className="lg:col-span-1">
             <Link href="/" className="flex items-center space-x-2 mb-6">
               <div className="w-10 h-10 bg-[#EB662B] rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-xl">T</span>
+                <span className="text-white font-bold text-xl">V</span>
               </div>
-              <span className="text-2xl font-bold text-white">Tourz</span>
+              <span className="text-2xl font-bold text-white">  voyage</span>
             </Link>
             
             <p className="text-gray-300 mb-6 leading-relaxed">
